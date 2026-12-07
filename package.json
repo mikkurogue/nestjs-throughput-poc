@@ -21,7 +21,7 @@
     "@nestjs/core": "^11.1.6",
     "@nestjs/platform-express": "^11.1.6",
     "busboy": "^1.6.0",
-    "csv-parse": "^6.1.0",
+    "csv-parse": "^7.0.2",
     "exceljs": "^4.4.0",
     "pg": "^8.16.3",
     "pg-copy-streams": "^7.0.0",
